@@ -11,9 +11,9 @@
 
 **10.11.2019**
 * set watch modes (energy saving)
-*  - Normal -> the watch work normally
- - Power-saving mode -> the app turn off the bluetooth on the watch
- - Trad-watch mode -> the watch only works as an analog one
+* * Normal -> the watch work normally
+* * Power-saving mode -> the app turn off the bluetooth on the watch
+* * Trad-watch mode -> the watch only works as an analog one
 * add do not disturb [on, off, scheduled] (need reconnect to apply)
 * send User details to watch [height, weight, age, gender]
 
@@ -45,7 +45,7 @@
 * add find my phone [on, off, ring duration]
 
 
-
+**Unknown date**
 * get blood pressure measurement result (work only if blood pressure is calibrated)
 * send weather
 * get steps per day
